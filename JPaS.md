@@ -36,6 +36,10 @@ Here is the server-code we required to write to process request in JPaS:
     1. `/jpas/demo?page=smartphone&id=000001` - the traditional way of putting parameters in the query. Page parameter defines the template. 
     2. `/jpas/demo/page/smartphone/id/000001` - "static" URL loved by Google and generally preferable. 
     3. `/jpas/demo/smartphone/000001`   - "static" URL with parameter names omitted. JPaS parses URL (pathInfo) and creates paramsMap where keys are going like `param0`, `param1` `param2`, and so on. 
+    In the last two examples browser will treat 000001 as a document, as result only absolute and relative to root paths will work:
+    `https://example.com/jpas/css/main.css` - will work;
+                       `/jpas/css/main.css` - will work;
+                             `css/main.css` - will not. But we should never use it anyway.  
 
 ### Size
 JPaS is really small - less than 200 lines of code.
