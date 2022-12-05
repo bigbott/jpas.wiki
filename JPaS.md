@@ -41,6 +41,23 @@ Here is the server-code we required to write to process request in JPaS:
                        `/jpas/css/main.css` - will work;
                              `css/main.css` - will not. But we should never use it anyway.  
 
+### Configuration
+JPaS needs to know the packages where `View `and `Model `classes are. We pass this info as init parameters to servlet: 
+`<servlet>
+        <servlet-name>jpasServlet</servlet-name>
+        <servlet-class>me.jpas.JpasServletController</servlet-class>
+        <load-on-startup>1</load-on-startup>
+        <init-param>
+            <param-name>viewPackage</param-name>
+            <param-value>demo.view</param-value>
+        </init-param>
+        <init-param>
+            <param-name>modelPackage</param-name>
+            <param-value>demo.model</param-value>
+        </init-param>
+    </servlet>`
+
+
 ### Size
 JPaS is really small - less than 200 lines of code.
 
