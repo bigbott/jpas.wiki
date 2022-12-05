@@ -52,7 +52,7 @@ The best way to start with JPaS is to download the project from github. If you d
 The project contains full demo code (client and server). 
 
 ### More simple Java frameworks
-**JRPC** is a Java JSON-RPC over HTTP web(*) mini framework. 
+**[JRPC](https://github.com/bigbott/jrpc)** is a Java JSON-RPC over HTTP web(*) mini framework. 
 *It can be used for creating back-ends for SPA web apps, mobile apps, desktop apps - any app that sends/receives JSON over HTTP.
 
 **JSId** - stands for Java Simple Identification. It is an authentication framework that uses custom encrypted JWT (JSON Web Tokens) for authentication. 
