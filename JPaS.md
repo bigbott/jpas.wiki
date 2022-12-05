@@ -41,6 +41,6 @@ Here is the server-code we required to write to process request in JPaS:
 JPaS is really small - less than 200 lines of code.
 
 ### Performance
-Blazingly fast. Request processing time is 3 ms. (Without network latency obviously).
+Blazingly fast. The request processing time is 3 ms. (Without network and DB latencies obviously).
 
   
