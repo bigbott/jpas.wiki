@@ -43,4 +43,22 @@ JPaS is really small - less than 200 lines of code.
 ### Performance
 Blazingly fast. The request processing time is 3 ms. (Without network and DB latencies obviously).
 
-  
+### Demo
+The demo is [here](https://phoneparator.com/jpas). 
+
+### Getting started
+The best way to start with JPaS is to download the project from github. If you don't use Netbeans your IDE should have 
+"Create a project from existing sources" option. Otherwise, please, change IDE or just copy-paste the code manually. 
+The project contains full demo code (client and server). 
+
+### More simple Java frameworks
+**JRPC** is a Java JSON-RPC over HTTP web(*) mini framework. 
+*It can be used for creating back-ends for SPA web apps, mobile apps, desktop apps - any app that sends/receives JSON over HTTP.
+
+**JSId** - stands for Java Simple Identification. It is an authentication framework that uses custom encrypted JWT (JSON Web Tokens) for authentication. 
+       It consists of a JQuery plugin that renders login/register dialogs and a Java Servlet Filter that check credentials and generates tokens. 
+          (not finished yet)  
+
+
+### License
+MIT license.
