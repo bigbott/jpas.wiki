@@ -42,7 +42,7 @@ Here is the server-code we required to write to process request in JPaS:
                              `css/main.css` - will not. But we should never use it anyway.  
 
 ### Configuration
-JPaS needs to know the packages where `View `and `Model `classes are. We pass this info as init parameters to servlet: 
+JPaS needs to know the packages where the `View `and `Model `classes are. We pass this info as init parameters to servlet: 
 `<servlet>
 
         <servlet-name>jpasServlet</servlet-name>
@@ -88,7 +88,7 @@ The project contains full demo code (client and server).
 **[JRPC](https://github.com/bigbott/jrpc)** is a Java JSON-RPC over HTTP web(*) mini framework. 
 *It can be used for creating back-ends for SPA web apps, mobile apps, desktop apps - any app that sends/receives JSON over HTTP.
 
-**JSId** - stands for Java Simple Identification. It is an authentication framework that uses custom encrypted JWT (JSON Web Tokens) for authentication. 
+**[JSId](https://github.com/bigbott/JSId)** - stands for Java Simple Identification. It is an authentication framework that uses custom encrypted JWT (JSON Web Tokens) for authentication. 
        It consists of a JQuery plugin that renders login/register dialogs and a Java Servlet Filter that check credentials and generates tokens. 
           (not finished yet)  
 
