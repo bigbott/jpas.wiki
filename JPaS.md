@@ -94,7 +94,6 @@ Though, it is possible to think about cases when JPaS can be used standalone: fo
 
 **[JSId](https://github.com/bigbott/JSId)** - stands for Java Simple Identification. It is an authentication framework that uses custom encrypted JWT (JSON Web Tokens) for authentication. 
        It consists of a JQuery plugin that renders login/register dialogs and a Java Servlet Filter that check credentials and generates tokens. 
-          (not finished yet)  
 
 
 ### License
